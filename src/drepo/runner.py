@@ -10,7 +10,8 @@ from .evaluation import run_kfold, run_lodo
 from .paths import RESULTS
 
 
-def run_protocol(method, data, protocol, repeats=1, seed=0, lodo_subset=None, verbose=True):
+def run_protocol(method, data, protocol, repeats=1, seed=0, lodo_subset=None, verbose=True,
+                 ckpt_dir=None):
     if protocol.startswith("cv"):
         return run_kfold(method, data, k=int(protocol[2:]), repeats=repeats, seed=seed,
                          verbose=verbose)
@@ -19,7 +20,7 @@ def run_protocol(method, data, protocol, repeats=1, seed=0, lodo_subset=None, ve
         if lodo_subset:
             rng = np.random.default_rng(seed)
             diseases = sorted(int(j) for j in rng.choice(data.n_diseases, lodo_subset, replace=False))
-        return run_lodo(method, data, diseases, seed=seed, verbose=verbose)
+        return run_lodo(method, data, diseases, seed=seed, verbose=verbose, ckpt_dir=ckpt_dir)
     raise ValueError(protocol)
 
 

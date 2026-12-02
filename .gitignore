@@ -13,3 +13,11 @@ Thumbs.db
 
 # Editor
 .vscode/
+
+# Report build outputs (regenerate with report/build_pdf.py)
+report/_pages/
+# LODO per-disease cache (regenerate with scripts/03_evaluate.py --protocol lodo)
+results/*/lodo_ckpt/
+results_backup_*/
+results_draft_snapshot/
+results_draft/

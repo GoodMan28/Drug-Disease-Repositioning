@@ -1,0 +1,123 @@
+Cdataset: 663 drugs, 409 diseases, 2532 known links (0.93% density)
+
+### MV-HGAT (ours)  [lodo]
+    25/409 diseases  (473s)
+    50/409 diseases  (1216s)
+    75/409 diseases  (1992s)
+    100/409 diseases  (2886s)
+    125/409 diseases  (4038s)
+    150/409 diseases  (4593s)
+    175/409 diseases  (5135s)
+    200/409 diseases  (5707s)
+    225/409 diseases  (6282s)
+    250/409 diseases  (6860s)
+    275/409 diseases  (7342s)
+    300/409 diseases  (7859s)
+    325/409 diseases  (8463s)
+    350/409 diseases  (9070s)
+    375/409 diseases  (9708s)
+    400/409 diseases  (10340s)
+==> MV-HGAT (ours): AUC 0.8887 | AUPR 0.3172 | mean per-disease AUC 0.8848
+
+### MBiRW  [lodo]
+    25/409 diseases  (1s)
+    50/409 diseases  (2s)
+    75/409 diseases  (3s)
+    100/409 diseases  (4s)
+    125/409 diseases  (5s)
+    150/409 diseases  (6s)
+    175/409 diseases  (7s)
+    200/409 diseases  (8s)
+    225/409 diseases  (9s)
+    250/409 diseases  (10s)
+    275/409 diseases  (11s)
+    300/409 diseases  (12s)
+    325/409 diseases  (13s)
+    350/409 diseases  (14s)
+    375/409 diseases  (15s)
+    400/409 diseases  (16s)
+==> MBiRW: AUC 0.8317 | AUPR 0.3663 | mean per-disease AUC 0.8337
+
+### DRRS  [lodo]
+    25/409 diseases  (55s)
+    50/409 diseases  (128s)
+    75/409 diseases  (209s)
+    100/409 diseases  (283s)
+    125/409 diseases  (364s)
+    150/409 diseases  (422s)
+    175/409 diseases  (488s)
+    200/409 diseases  (553s)
+    225/409 diseases  (623s)
+    250/409 diseases  (692s)
+    275/409 diseases  (747s)
+    300/409 diseases  (810s)
+    325/409 diseases  (884s)
+    350/409 diseases  (954s)
+    375/409 diseases  (1032s)
+    400/409 diseases  (1106s)
+==> DRRS: AUC 0.7291 | AUPR 0.1084 | mean per-disease AUC 0.7728
+
+### SCMFDD  [lodo]
+    25/409 diseases  (17s)
+    50/409 diseases  (41s)
+    75/409 diseases  (66s)
+    100/409 diseases  (89s)
+    125/409 diseases  (116s)
+    150/409 diseases  (137s)
+    175/409 diseases  (160s)
+    200/409 diseases  (182s)
+    225/409 diseases  (204s)
+    250/409 diseases  (226s)
+    275/409 diseases  (243s)
+    300/409 diseases  (262s)
+    325/409 diseases  (285s)
+    350/409 diseases  (307s)
+    375/409 diseases  (332s)
+    400/409 diseases  (360s)
+==> SCMFDD: AUC 0.7606 | AUPR 0.0908 | mean per-disease AUC 0.7833
+
+### NIMCGCN  [lodo]
+    25/409 diseases  (97s)
+    50/409 diseases  (236s)
+    75/409 diseases  (392s)
+    100/409 diseases  (537s)
+    125/409 diseases  (690s)
+    150/409 diseases  (796s)
+    175/409 diseases  (924s)
+    200/409 diseases  (1058s)
+    225/409 diseases  (1197s)
+    250/409 diseases  (1339s)
+    275/409 diseases  (1444s)
+    300/409 diseases  (1561s)
+    325/409 diseases  (1701s)
+    350/409 diseases  (1831s)
+    375/409 diseases  (1976s)
+    400/409 diseases  (2120s)
+==> NIMCGCN: AUC 0.8038 | AUPR 0.0733 | mean per-disease AUC 0.7660
+
+### LAGCN  [lodo]
+    25/409 diseases  (74s)
+    50/409 diseases  (171s)
+    75/409 diseases  (266s)
+    100/409 diseases  (362s)
+    125/409 diseases  (465s)
+    150/409 diseases  (545s)
+    175/409 diseases  (633s)
+    200/409 diseases  (722s)
+    225/409 diseases  (817s)
+    250/409 diseases  (909s)
+    275/409 diseases  (985s)
+    300/409 diseases  (1063s)
+    325/409 diseases  (1164s)
+    350/409 diseases  (1251s)
+    375/409 diseases  (1349s)
+    400/409 diseases  (1440s)
+==> LAGCN: AUC 0.7540 | AUPR 0.1365 | mean per-disease AUC 0.7344
+
+         method    AUC   AUPR  R-Prec     F1  Precision  Recall  Specificity  Accuracy    MCC   P@10   R@10  NDCG@10    MRR  mean_per_disease_AUC  mean_per_disease_AUPR  mean_per_disease_P@10  mean_per_disease_R@10  mean_per_disease_NDCG@10  mean_per_disease_MRR  n_diseases
+          DRRS 0.7291 0.1084  0.1742 0.1812     0.2130  0.1576       0.9945    0.9867 0.1766 0.1071 0.3357   0.3084 0.3596                0.7728                 0.2900                 0.1071                 0.3357                    0.3084                0.3596         409
+         LAGCN 0.7540 0.1365  0.2401 0.2442     0.2641  0.2271       0.9940    0.9869 0.2383 0.0924 0.1436   0.1444 0.1954                0.7344                 0.1375                 0.0924                 0.1436                    0.1444                0.1954         409
+         MBiRW 0.8317 0.3663  0.3922 0.4282     0.5875  0.3369       0.9978    0.9916 0.4410 0.2034 0.4416   0.4433 0.4893                0.8337                 0.4159                 0.2034                 0.4416                    0.4433                0.4893         409
+MV-HGAT (ours) 0.8887 0.3172  0.3665 0.3896     0.4650  0.3353       0.9964    0.9902 0.3900 0.1858 0.4073   0.4061 0.4739                0.8848                 0.3793                 0.1858                 0.4073                    0.4061                0.4739         409
+       NIMCGCN 0.8038 0.0733  0.1457 0.1511     0.1289  0.1825       0.9884    0.9809 0.1439 0.0716 0.1878   0.1486 0.1865                0.7660                 0.1357                 0.0716                 0.1878                    0.1486                0.1865         409
+        SCMFDD 0.7606 0.0908  0.1398 0.1638     0.1507  0.1793       0.9905    0.9829 0.1558 0.0988 0.2808   0.2464 0.3231                0.7833                 0.2290                 0.0988                 0.2808                    0.2464                0.3231         409

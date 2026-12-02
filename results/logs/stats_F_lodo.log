@@ -1,0 +1,99 @@
+Fdataset: 593 drugs, 313 diseases, 1933 known links (1.04% density)
+
+### MV-HGAT (ours)  [lodo]
+    25/313 diseases  (422s)
+    50/313 diseases  (990s)
+    75/313 diseases  (1578s)
+    100/313 diseases  (2113s)
+    125/313 diseases  (2520s)
+    150/313 diseases  (2994s)
+    175/313 diseases  (3529s)
+    200/313 diseases  (4007s)
+    225/313 diseases  (4402s)
+    250/313 diseases  (5127s)
+    275/313 diseases  (5682s)
+    300/313 diseases  (6314s)
+==> MV-HGAT (ours): AUC 0.8187 | AUPR 0.1662 | mean per-disease AUC 0.8505
+
+### MBiRW  [lodo]
+    25/313 diseases  (1s)
+    50/313 diseases  (1s)
+    75/313 diseases  (2s)
+    100/313 diseases  (3s)
+    125/313 diseases  (3s)
+    150/313 diseases  (4s)
+    175/313 diseases  (5s)
+    200/313 diseases  (5s)
+    225/313 diseases  (6s)
+    250/313 diseases  (7s)
+    275/313 diseases  (7s)
+    300/313 diseases  (8s)
+==> MBiRW: AUC 0.7855 | AUPR 0.2143 | mean per-disease AUC 0.7944
+
+### DRRS  [lodo]
+    25/313 diseases  (49s)
+    50/313 diseases  (118s)
+    75/313 diseases  (191s)
+    100/313 diseases  (258s)
+    125/313 diseases  (303s)
+    150/313 diseases  (359s)
+    175/313 diseases  (418s)
+    200/313 diseases  (473s)
+    225/313 diseases  (519s)
+    250/313 diseases  (587s)
+    275/313 diseases  (635s)
+    300/313 diseases  (703s)
+==> DRRS: AUC 0.6902 | AUPR 0.0732 | mean per-disease AUC 0.7398
+
+### SCMFDD  [lodo]
+    25/313 diseases  (17s)
+    50/313 diseases  (42s)
+    75/313 diseases  (67s)
+    100/313 diseases  (90s)
+    125/313 diseases  (106s)
+    150/313 diseases  (125s)
+    175/313 diseases  (145s)
+    200/313 diseases  (164s)
+    225/313 diseases  (179s)
+    250/313 diseases  (205s)
+    275/313 diseases  (225s)
+    300/313 diseases  (252s)
+==> SCMFDD: AUC 0.7004 | AUPR 0.0673 | mean per-disease AUC 0.7439
+
+### NIMCGCN  [lodo]
+    25/313 diseases  (105s)
+    50/313 diseases  (258s)
+    75/313 diseases  (417s)
+    100/313 diseases  (559s)
+    125/313 diseases  (656s)
+    150/313 diseases  (764s)
+    175/313 diseases  (892s)
+    200/313 diseases  (1015s)
+    225/313 diseases  (1117s)
+    250/313 diseases  (1274s)
+    275/313 diseases  (1386s)
+    300/313 diseases  (1567s)
+==> NIMCGCN: AUC 0.7398 | AUPR 0.0332 | mean per-disease AUC 0.7132
+
+### LAGCN  [lodo]
+    25/313 diseases  (85s)
+    50/313 diseases  (207s)
+    75/313 diseases  (352s)
+    100/313 diseases  (471s)
+    125/313 diseases  (527s)
+    150/313 diseases  (616s)
+    175/313 diseases  (701s)
+    200/313 diseases  (781s)
+    225/313 diseases  (850s)
+    250/313 diseases  (946s)
+    275/313 diseases  (1008s)
+    300/313 diseases  (1105s)
+==> LAGCN: AUC 0.7181 | AUPR 0.0600 | mean per-disease AUC 0.6977
+
+         method    AUC   AUPR  R-Prec     F1  Precision  Recall  Specificity  Accuracy    MCC   P@10   R@10  NDCG@10    MRR  mean_per_disease_AUC  mean_per_disease_AUPR  mean_per_disease_P@10  mean_per_disease_R@10  mean_per_disease_NDCG@10  mean_per_disease_MRR  n_diseases
+          DRRS 0.6902 0.0732  0.1164 0.1200     0.0930  0.1692       0.9826    0.9742 0.1130 0.0942 0.2802   0.2435 0.2969                0.7398                 0.2167                 0.0942                 0.2802                    0.2435                0.2969         313
+         LAGCN 0.7181 0.0600  0.1221 0.1243     0.1706  0.0978       0.9950    0.9857 0.1223 0.0722 0.1216   0.1155 0.1576                0.6977                 0.1177                 0.0722                 0.1216                    0.1155                0.1576         313
+         MBiRW 0.7855 0.2143  0.2566 0.2751     0.3929  0.2116       0.9966    0.9884 0.2829 0.1684 0.3391   0.3379 0.3986                0.7944                 0.3148                 0.1684                 0.3391                    0.3379                0.3986         313
+MV-HGAT (ours) 0.8187 0.1662  0.2323 0.2356     0.2701  0.2090       0.9941    0.9859 0.2305 0.1489 0.3412   0.3139 0.3857                0.8505                 0.2852                 0.1489                 0.3412                    0.3139                0.3857         313
+       NIMCGCN 0.7398 0.0332  0.0626 0.0851     0.0566  0.1707       0.9701    0.9617 0.0820 0.0594 0.1474   0.1146 0.1492                0.7132                 0.1031                 0.0594                 0.1474                    0.1146                0.1492         313
+        SCMFDD 0.7004 0.0673  0.1076 0.1158     0.0818  0.1987       0.9765    0.9684 0.1132 0.0901 0.2107   0.1865 0.2582                0.7439                 0.1717                 0.0901                 0.2107                    0.1865                0.2582         313
